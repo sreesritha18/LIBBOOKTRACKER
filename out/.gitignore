@@ -1,0 +1,8 @@
+# .gitignore
+*.class
+/data/*.txt
+.vscode/
+.idea/
+*.iml
+target/
+out/
